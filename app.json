@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "0d30f271-650e-4ad1-9fee-98f416ff87d6"
+      }
+    },
+    "android": {
+      "package": "com.gamer1322.scanitbackend"
+    }
+  }
+}
